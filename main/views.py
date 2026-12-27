@@ -30,6 +30,7 @@ def home(response):
     return render(response, "main/home.html", {"name": "Bumpy's website"})
 
 def create(response):
+    response.user
     if response.method == "POST":
         form = CreateNewList(response.POST)
         if form.is_valid():
